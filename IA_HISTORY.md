@@ -1,7 +1,7 @@
 # IA_HISTORY.md — Registro de Uso de IA
 
-**Alumno/a:** <!-- Tu nombre completo -->
-**Fecha:** <!-- Fecha del examen, ej: 21/04/2026 -->
+**Alumno/a:** Santiago Silva
+**Fecha:** 23/04/2026
 
 ---
 
@@ -26,29 +26,27 @@
 
 ```
 <!--
-  Indicá en qué punto del examen usaste este prompt.
-  No es sobre la hora exacta — es sobre el contexto: ¿qué estabas intentando resolver cuando recurriste a la IA?
-  Ej: "Cuando no sabía cómo estructurar el layout con Grid."
-  Ej: "Al terminar el HTML, para verificar si me faltaba algo de accesibilidad."
-  Ej: "Al principio del ejercicio de JS, para entender cómo arrancar."
+  Estaba intentando hacer el CSS mas lindo o ver si lo que hice lo hice bien
 -->
 ```
 
 ### Lo que le pedí a la IA
 
 ```
-<!-- Pegá aquí el prompt exacto que escribiste. Debe ser el texto que vos escribiste, no la respuesta. -->
+Definir layout macro con grid-template-areas para header, main y footer.
+
+Usar display: flex para la barra de navegación y las etiquetas de habilidades (.tags).
+
+Eliminar los estilos inline y el bloque <style> del HTML.
 ```
 
 ### Análisis del resultado obtenido
 
 ```
 <!--
-  Describí con tus propias palabras qué generó la IA. No copies el código ni la respuesta — analizála.
-  Mínimo 3 oraciones. Respondé:
-  - ¿Qué enfoque tomó la IA para resolver el problema?
-  - ¿El resultado era lo que esperabas? ¿Por qué sí o por qué no?
-  - ¿Qué parte te resultó útil como punto de partida?
+  Los hizo pero no lo hizo bien, le costó tener consistencia y coherencia en lo que me decia.
+  Al momento de ver el codigo se olvidaba de cosas o hacia errores que ya habia mejorado.
+  Me preguntó muchas veces lo mismo.
 -->
 ```
 
@@ -56,13 +54,9 @@
 
 ```
 <!--
-  Esta sección es la más importante. Sé específico/a. Mínimo 3 oraciones.
-  Respondé:
-  - ¿Qué error concreto tenía el resultado? (semántico, de accesibilidad, lógico, de estilo, etc.)
-  - ¿Cómo lo detectaste? (al probarlo en el browser, al leer el código, al ver la consola...)
-  - ¿Por qué estaba técnicamente incorrecto o insuficiente?
-  - ¿Qué cambiaste exactamente para que funcionara bien?
-  Si no corregiste nada, explicá por qué el resultado era correcto tal como estaba.
+  Agregué el nombre de cosas que se olvidó.
+  Arreglé los colores que confundió.
+  Cambie nombres de clases o id que habia cambiado.
 -->
 ```
 
@@ -74,29 +68,67 @@
 
 ```
 <!--
-  Indicá en qué punto del examen usaste este prompt.
-  No es sobre la hora exacta — es sobre el contexto: ¿qué estabas intentando resolver cuando recurriste a la IA?
-  Ej: "Cuando no sabía cómo estructurar el layout con Grid."
-  Ej: "Al terminar el HTML, para verificar si me faltaba algo de accesibilidad."
-  Ej: "Al principio del ejercicio de JS, para entender cómo arrancar."
+  En el momento de hacer el JS, lo hice y le pedí que haga uno porque me quedé trabado
 -->
 ```
 
 ### Lo que le pedí a la IA
 
 ```
-<!-- Pegá aquí el prompt exacto que escribiste. Debe ser el texto que vos escribiste, no la respuesta. -->
+con este html y este css segui estas reglas para crear un archivo .js: JavaScript (crear script.js)
+
+
+
+El archivo se vincula desde el HTML con <script src="script.js"></script>. Verificar resultados en DevTools → Console.
+
+Variables:
+
+Declarar las stats del personaje (name, characterClass, level, health, mana, attack, defense) usando const o let según corresponda. Nunca usar var.
+
+Funciones a implementar:
+
+FunciónTipoQué debe hacercalculateDamage(attack, defense)DeclaradaRetornar la diferencia entre ataque y defensa. Si el resultado es negativo, retornar 0.
+
+• attack: valor numérico de ataque del personaje.
+
+• defense: valor numérico de defensa del enemigo.isAlive(health)Arrow functionRetornar true solo si health es estrictamente mayor a 0. Valores negativos también retornan false.
+
+• health: puntos de vida actuales del personaje.canCastSpell(currentMana, spellCost, isStunned)Arrow functionRetornar true solo si hay mana suficiente y el personaje no está aturdido.
+
+• currentMana: mana disponible actualmente.
+
+• spellCost: costo en mana del hechizo a lanzar.
+
+• isStunned: booleano que indica si el personaje está aturdido.getPresentation(name, characterClass, level)DeclaradaRetornar un string con el formato exacto: 'Nombre — Clase (Nivel N)'.
+
+Ej: 'Zara Darkbane — Hechicera (Nivel 7)'
+
+• name: nombre del personaje.
+
+• characterClass: clase del personaje (guerrero, mago, etc.).
+
+• level: nivel actual del personaje.
+
+Resultados:
+
+Llamar a cada función con los valores declarados y mostrar cada resultado con console.log.
+
+Buenas prácticas obligatorias:
+
+Nombres descriptivos (no x, a, temp).
+
+Sin var.
+
+Sin números mágicos: usar las constantes declaradas como argumentos, no valores sueltos.
 ```
 
 ### Análisis del resultado obtenido
 
 ```
 <!--
-  Describí con tus propias palabras qué generó la IA. No copies el código ni la respuesta — analizála.
-  Mínimo 3 oraciones. Respondé:
-  - ¿Qué enfoque tomó la IA para resolver el problema?
-  - ¿El resultado era lo que esperabas? ¿Por qué sí o por qué no?
-  - ¿Qué parte te resultó útil como punto de partida?
+  La ia lo resolvió pero al momento de usarlo no hacia nada.
+  Le comenté que no funciona e hizo otra cosa.
+  Siempre que le decia que no funciona iba alejandose mas de lo que le pedí.
 -->
 ```
 
@@ -104,14 +136,9 @@
 
 ```
 <!--
-  Esta sección es la más importante. Sé específico/a. Mínimo 3 oraciones.
-  Respondé:
-  - ¿Qué error concreto tenía el resultado? (semántico, de accesibilidad, lógico, de estilo, etc.)
-  - ¿Cómo lo detectaste? (al probarlo en el browser, al leer el código, al ver la consola...)
-  - ¿Por qué estaba técnicamente incorrecto o insuficiente?
-  - ¿Qué cambiaste exactamente para que funcionara bien?
-  Si no corregiste nada, explicá por qué el resultado era correcto tal como estaba.
--->
+  Tube que cambiar muchos "var" por "let".
+  Declaró cosas que no usó, las tuve que sacar.
+  Los console.log los habia hecho en frances, no se porqué.
 ```
 
 ---
@@ -120,9 +147,8 @@
 
 ```
 <!--
-  Mínimo 3 oraciones. Respondé:
-  - ¿Qué tipo de errores repitió la IA que tuviste que corregir?
-  - ¿Hubo algo que la IA resolvió bien a la primera sin que necesitaras tocarlo?
-  - ¿Cambiarías la forma en que le pedís cosas a la IA la próxima vez? ¿Por qué?
+  La ia resolvió en parte las cosas, si le pido algo espesifico si lo hace con coherencia pero si le pido elgo mas grande se pierde.
+  No hubo nada grande que no tuve que tocar, siempre hacia algo sin coherencia.
+  Le pediria las cosas con un prompt mas detallado, no solo hablando o mostrando cosas, sinó en donde pueda ser mas espesifico.
 -->
 ```
