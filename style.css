@@ -1,168 +1,250 @@
 body {
-      font-family: Georgia, serif;
-      margin: 0;
-      /* Error: bajo contraste — texto gris claro sobre fondo casi blanco */
-      color: #bbb;
-      background: #f5f5f5;
-    }
+    font-family: Georgia, serif;
+    margin: 0;
+    color: #d1d1d1;
+    background: #f5f5f5;
+}
 
-.header {
-      background: #1a1a2e;
-      padding: 16px 40px;
-      border-bottom: 3px solid #e94560;
-    }
+.container {
+    display: grid;
+    min-height: 100vh;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    grid-template-rows: auto 1fr auto;
+}
+
+header {
+    grid-area: header;
+    background: #1a1a2e;
+    padding: 16px 40px;
+    border-bottom: 3px solid #e94560;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
 .logo {
-      color: #e94560;
-      font-size: 1.4rem;
-      font-weight: bold;
-    }
+    color: #e94560;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
 
-    /* Error: sin flexbox, navegación con display inline-block */
+.nav-links {
+    display: flex; 
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
 .nav-links a {
-      display: inline-block;
-      margin-right: 20px;
-      text-decoration: none;
-      /* Error: muy bajo contraste sobre fondo oscuro */
-      color: #555;
-    }
+    text-decoration: none;
+    color: #a0a0a0; 
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e94560;
+}
+
+main {
+    grid-area: main;
+}
+
+.hero, .stats-section, .skills-section, .challenge-section {
+    padding: 60px 40px;
+}
 
 .hero {
-      padding: 60px 40px;
-      background: #16213e;
-    }
+    background: #16213e;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
 
 .avatar {
-      width: 120px;
-      height: 120px;
-      border-radius: 50%;
-      border: 3px solid #e94560;
-    }
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #e94560;
+    object-fit: cover;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #e94560;
+    margin: 0;
+}
 
 .class-badge {
-      display: inline-block;
-      background: #e94560;
-      padding: 4px 12px;
-      border-radius: 20px;
-      font-size: 0.85rem;
-      margin-top: 8px;
-      /* Error: texto de badge también con bajo contraste */
-      color: #aaa;
-    }
+    display: inline-block;
+    background: #e94560;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    margin-top: 8px;
+    color: #fff; 
+}
 
-.section-title {
-      font-size: 1.8rem;
-      /* Error: color de encabezado con bajo contraste */
-      color: #ccc;
-      margin-bottom: 24px;
-      border-bottom: 2px solid #e94560;
-      padding-bottom: 8px;
-    }
+.hero-bio {
+    margin-top: 16px;
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+.hero-meta {
+    margin-top: 20px;
+}
+
+.meta-item {
+    margin-bottom: 6px;
+}
+
+.meta-label {
+    color: #e94560;
+    font-weight: bold;
+}
 
 .stats-section {
-      padding: 60px 40px;
-      background: #0f3460;
-    }
+    background: #0f3460;
+}
 
-    /* Error: grilla de stats con float en lugar de CSS Grid */
+.section-title {
+    font-size: 1.8rem;
+    color: #eee;
+    margin-bottom: 24px;
+    border-bottom: 2px solid #e94560;
+    padding-bottom: 8px;
+}
+
 .stats-grid {
-      overflow: hidden;
-    }
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+}
 
 .stat-card {
-      float: left;
-      width: 22%;
-      margin: 1.5%;
-      background: #16213e;
-      border: 1px solid #e94560;
-      padding: 20px;
-      text-align: center;
-      box-sizing: border-box;
-      border-radius: 8px;
-    }
+    background: #16213e;
+    border: 1px solid #e94560;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.stat-icon {
+    width: 40px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
 
 .stat-value {
-      font-size: 2.5rem;
-      font-weight: bold;
-      color: #e94560;
-    }
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #e94560;
+}
 
 .stat-label {
-      font-size: 0.85rem;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      /* Error: bajo contraste */
-      color: #888;
-    }
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #888;
+}
 
 .skills-section {
-      padding: 60px 40px;
-      background: #1a1a2e;
-    }
+    background: #1a1a2e;
+}
 
 .skill-card {
-      border: 1px solid #e94560;
-      border-radius: 8px;
-      padding: 16px 20px;
-      margin-bottom: 12px;
-      background: #16213e;
-    }
+    border: 1px solid #e94560;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background: #16213e;
+}
+
+.skill-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #e94560;
+    margin-top: 0;
+}
+
+.skill-desc {
+    margin: 10px 0;
+}
 
 .skill-cost {
-      font-size: 0.8rem;
-      /* Error: bajo contraste */
-      color: #777;
-      margin-top: 4px;
-    }
+    font-size: 0.85rem;
+    color: #aaa;
+    font-style: italic;
+}
 
 .tags {
-      margin-top: 8px;
-    }
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
 
 .tag {
-      display: inline-block;
-      background: #e94560;
-      padding: 2px 8px;
-      font-size: 0.75rem;
-      border-radius: 4px;
-      margin-right: 4px;
-      color: #fff;
-    }
+    background: #e94560;
+    padding: 4px 10px;
+    font-size: 0.75rem;
+    border-radius: 4px;
+    color: #fff;
+}
 
 .challenge-section {
-      padding: 60px 40px;
-      background: #0f3460;
-    }
+    background: #0f3460;
+}
 
-/* Error: campos sin estilos accesibles, sin indicador de foco visible */
+#challenge-form label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
 input, select {
-      display: block;
-      width: 100%;
-      max-width: 500px;
-      padding: 10px;
-      margin-bottom: 14px;
-      border: 1px solid #e94560;
-      background: #16213e;
-      color: #bbb;
-      box-sizing: border-box;
-      border-radius: 4px;
-    }
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #e94560;
+    background: #16213e;
+    color: #fff;
+    border-radius: 4px;
+}
 
-    /* Error: botón de envío como div, no como button */
-.btn {
-      display: inline-block;
-      padding: 10px 28px;
-      background: #e94560;
-      color: #fff;
-      cursor: pointer;
-      border-radius: 4px;
-      font-size: 1rem;
-    }
+button {
+    display: inline-block;
+    padding: 12px 30px;
+    background: #e94560;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: background 0.3s;
+}
 
-.footer {
-      background: #1a1a2e;
-      color: #fff;
-      text-align: center;
-      padding: 20px;
-      border-top: 3px solid #e94560;
-    }
+button:hover {
+    background: #ff5e78;
+}
+
+footer {
+    grid-area: footer;
+    background: #1a1a2e;
+    color: #fff;
+    text-align: center;
+    padding: 30px;
+    border-top: 3px solid #e94560;
+}
+
+.footer-text {
+    margin: 5px 0;
+    font-size: 0.9rem;
+}
