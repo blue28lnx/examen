@@ -200,6 +200,11 @@ main {
     background: #0f3460;
 }
 
+.challenge-intro {
+    margin-bottom: 24px; 
+    max-width: 600px;
+}
+
 #challenge-form label {
     display: block;
     margin-bottom: 5px;
